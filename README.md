@@ -1,6 +1,6 @@
 
 <<<<<<< HEAD
-# It Solutions - Responsive Company Website
+# IT Solutions - Responsive Company Website
 =======
 # IT Solutions - Responsive Company Website
 >>>>>>> 57be3ee (Update README file)
