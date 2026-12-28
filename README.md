@@ -1,10 +1,10 @@
 
-# Negits Solutions - Responsive Company Website
+# It Solutions - Responsive Company Website
 
 ## Project Description
 
 This project is a responsive company website created
-for Negits Solutions as part of the 30-Day Full Stack
+for It Solutions as part of the 30-Day Full Stack
 Development Program.
 
 The website is developed using HTML5, CSS3 and JavaScript.
@@ -49,7 +49,6 @@ Negits-Solutions-Website/
 - README.md
 
 ## How to Run the Project
-
 1. Clone the GitHub repository.
 2. Open the project folder in VS Code.
 3. Open index.html in your browser.
