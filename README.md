@@ -1,10 +1,14 @@
 
+<<<<<<< HEAD
 # It Solutions - Responsive Company Website
+=======
+# IT Solutions - Responsive Company Website
+>>>>>>> 57be3ee (Update README file)
 
 ## Project Description
 
 This project is a responsive company website created
-for It Solutions as part of the 30-Day Full Stack
+for IT Solutions as part of the 30-Day Full Stack
 Development Program.
 
 The website is developed using HTML5, CSS3 and JavaScript.
@@ -41,7 +45,7 @@ The website is developed using HTML5, CSS3 and JavaScript.
 
 ## Folder Structure
 
-Negits-Solutions-Website/
+It_Solution/
 - index.html
 - css/style.css
 - js/script.js
