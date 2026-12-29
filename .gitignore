@@ -1,0 +1,9 @@
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# Editor files
+.vscode/
+
+# Temporary files
+*.log

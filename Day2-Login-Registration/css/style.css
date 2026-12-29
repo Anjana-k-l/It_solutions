@@ -1,0 +1,303 @@
+  /*  GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+
+   /*  MAIN CONTAINER */
+
+
+.auth-container {
+    width: 100%;
+    max-width: 450px;
+}
+
+.auth-card {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.register-card {
+    max-width: 100%;
+}
+
+
+   /*  LOGO */
+
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    color: #667eea;
+    margin-bottom: 25px;
+}
+
+.logo span {
+    color: #333333;
+}
+
+
+   /*  HEADINGS */
+
+
+h1 {
+    text-align: center;
+    font-size: 27px;
+    color: #222222;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777777;
+    margin-bottom: 28px;
+    font-size: 14px;
+}
+
+
+   /*  FORM GROUP */
+
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cccccc;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+   /*  PASSWORD SHOW/HIDE */
+
+
+.password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-wrapper input {
+    padding-right: 65px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    border: none;
+    background: transparent;
+    color: #667eea;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.toggle-password:hover {
+    color: #764ba2;
+}
+
+
+   /*  REMEMBER ME AND FORGOT PASSWORD */
+
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0 20px;
+    font-size: 13px;
+}
+
+.remember-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #555555;
+}
+
+.form-options a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+.form-options a:hover {
+    text-decoration: underline;
+}
+
+
+   /*  TERMS AND CONDITIONS */
+
+
+.terms-group {
+    margin: 12px 0 18px;
+    font-size: 13px;
+    color: #555555;
+}
+
+.terms-group label {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+    line-height: 1.5;
+}
+
+.terms-group input {
+    margin-top: 3px;
+}
+
+.terms-group a {
+    color: #667eea;
+    text-decoration: none;
+}
+
+
+   /*  ERROR MESSAGES */
+
+
+.error {
+    display: block;
+    color: #e53935;
+    font-size: 12px;
+    margin-top: 6px;
+    min-height: 0;
+}
+
+.error:empty {
+    display: none;
+}
+
+.form-group input.invalid {
+    border-color: #e53935;
+}
+
+/* SUCCESS MESSAGE */
+
+
+.success {
+    color: #168548;
+    background: #e8f7ee;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 15px;
+    display: none;
+    text-align: center;
+}
+
+/* /SUBMIT BUTTON */
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+ /* BOTTOM TEXT */
+
+
+.bottom-text {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 13px;
+    color: #666666;
+}
+
+.bottom-text a {
+    color: #667eea;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.bottom-text a:hover {
+    text-decoration: underline;
+}
+
+
+    /* RESPONSIVE DESIGN */
+
+
+/* Tablet */
+
+@media (max-width: 768px) {
+
+    .auth-container {
+        max-width: 430px;
+    }
+
+    .auth-card {
+        padding: 30px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .auth-card {
+        padding: 23px 18px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .form-options {
+        font-size: 12px;
+    }
+
+    .form-group input {
+        padding: 12px;
+    }
+
+}
